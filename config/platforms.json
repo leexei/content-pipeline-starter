@@ -1,0 +1,58 @@
+{
+  "youtube": {
+    "max_caption_length": 5000,
+    "max_hashtags": 15,
+    "min_hashtags": 0,
+    "image": {
+      "min_width": 1280,
+      "min_height": 720,
+      "aspect_ratios": ["16/9"]
+    },
+    "video": {
+      "max_duration_seconds": 43200,
+      "max_file_size_mb": 256000,
+      "supported_formats": ["mp4", "avi", "mov", "wmv", "flv", "webm"]
+    }
+  },
+  "instagram": {
+    "max_caption_length": 2200,
+    "max_hashtags": 30,
+    "min_hashtags": 3,
+    "image": {
+      "min_width": 320,
+      "min_height": 320,
+      "max_width": 1440,
+      "aspect_ratios": ["1/1", "4/5", "1.91/1"]
+    },
+    "video": {
+      "max_duration_seconds": 90,
+      "max_file_size_mb": 100,
+      "supported_formats": ["mp4", "mov"]
+    }
+  },
+  "tiktok": {
+    "max_caption_length": 2200,
+    "max_hashtags": 20,
+    "min_hashtags": 0,
+    "image": {
+      "min_width": 720,
+      "min_height": 1280,
+      "aspect_ratios": ["9/16"]
+    },
+    "video": {
+      "max_duration_seconds": 600,
+      "max_file_size_mb": 4096,
+      "supported_formats": ["mp4", "webm"]
+    }
+  },
+  "google_business_profile": {
+    "max_caption_length": 1500,
+    "max_hashtags": 0,
+    "min_hashtags": 0,
+    "image": {
+      "min_width": 250,
+      "min_height": 250,
+      "max_file_size_mb": 5
+    }
+  }
+}
